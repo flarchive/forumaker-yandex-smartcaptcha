@@ -1,0 +1,29 @@
+.YandexSmartCaptcha {
+  margin-top: 12px;
+}
+
+.YandexSmartCaptcha-container {
+  min-height: 100px;
+}
+
+.YandexSmartCaptcha iframe {
+  max-width: 100%;
+  border: 0;
+}
+
+.LogInModal,
+.SignUpModal {
+  .YandexSmartCaptcha {
+    width: 100%;
+  }
+}
+
+// Invisible mode: the widget has no box of its own (Yandex places the
+// challenge and the data-processing notice itself), so it takes no space.
+.YandexSmartCaptcha--invisible {
+  margin: 0;
+
+  .YandexSmartCaptcha-container {
+    min-height: 0;
+  }
+}
